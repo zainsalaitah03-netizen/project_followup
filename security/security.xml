@@ -1,0 +1,7 @@
+<odoo>
+
+    <record id="group_followup_user" model="res.groups">
+        <field name="name">Follow-up User</field>
+    </record>
+
+</odoo>
